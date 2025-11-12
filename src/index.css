@@ -1,0 +1,119 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  overflow-wrap: break-word;
+}
+
+:root {
+  /* TODO refactor var values */
+  --font-size-l: 0.875rem;
+  --font-size-m: 0.825rem;
+  --font-size-s: 0.75rem;
+  --font-size-xs: 0.6875rem;
+
+  --font-weight-regular: 500;
+  --font-weight-medium: 600;
+
+  --spacing-xs: 4px;
+  --spacing-s: 6px;
+  --spacing-m: 8px;
+  --spacing-l: 12px;
+  --spacing-xl: 16px;
+  --spacing-xxl: 24px;
+  --spacing-3xl: 38px;
+
+  --bg-main: #ecf2f9;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #ffffff;
+  --text-main: #1f1f1f;
+  --text-secondary: #474747;
+  --text-tertiary: #e3e3e3;
+  --accent-1: #cee3fd;
+  --accent-2: #001f48;
+  --accent-3: #f2f2f2;
+  --accent-4: #1a73e8;
+  --accent-5: #8ab4f8;
+  --hover-1: rgba(161, 161, 161, 0.2);
+  --hover-2: rgba(28, 28, 28, 0.051);
+  --outline-color: #1a73e8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #282828;
+    --bg-secondary: #3c3c3c;
+    --bg-tertiary: #1f1f1f;
+    --text-main: #e3e3e3;
+    --text-secondary: #c7c7c7;
+    --text-tertiary: #1f1f1f;
+    --accent-1: #004b77;
+    --accent-2: #bce7ff;
+    --accent-3: #282828;
+    --accent-4: #8ab4f8;
+    --accent-5: #1a73e8;
+    --hover-1: hsla(0, 0%, 89%, 0.1);
+    --hover-2: hsla(0, 0%, 89%, 0.2);
+    --outline-color: #4285f4;
+  }
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  font-size: var(--font-size-m);
+  font-weight: var(--font-weight-regular);
+  color-scheme: light dark;
+  color: var(--text-main);
+  overflow: hidden;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img,
+svg {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+input,
+button {
+  background: none;
+  border: none;
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* utility class to visually hide but keep it accessible to screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

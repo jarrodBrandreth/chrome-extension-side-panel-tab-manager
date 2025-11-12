@@ -1,0 +1,21 @@
+.header {
+  padding: var(--spacing-l) var(--spacing-xl);
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  background-color: var(--bg-secondary);
+  display: flex;
+  align-items: center;
+}
+
+.heading {
+  font-size: var(--font-size-l);
+  font-weight: var(--font-weight-medium);
+}
+
+.actions_container {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  flex: 1 1 auto;
+  margin-left: auto;
+}

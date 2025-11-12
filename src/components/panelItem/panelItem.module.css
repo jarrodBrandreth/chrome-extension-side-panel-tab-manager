@@ -1,0 +1,161 @@
+.panel_item {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.panel_item:hover,
+.panel_item:focus-within {
+  background-color: var(--hover-1);
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  flex: 1 1 0;
+  min-width: 0;
+  padding: var(--spacing-s) var(--spacing-l);
+  cursor: auto;
+  outline: none;
+}
+
+.panel_item:hover .content,
+.panel_item:focus-within .content {
+  padding-right: var(--spacing-3xl);
+}
+
+.icon_container {
+  position: relative;
+  background-color: var(--accent-3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  height: 56px;
+  flex: 0 0 56px;
+  margin: 0 var(--spacing-xl) 0 0;
+}
+
+.icon_container img,
+.icon_container svg {
+  width: 18px;
+  aspect-ratio: 1/1;
+  margin: var(--spacing-xs);
+}
+
+.compact .icon_container {
+  height: unset;
+  flex-basis: unset;
+  border-radius: 4px;
+}
+
+.text_container {
+  flex: 1 1 0;
+  min-width: 0;
+  width: 100%;
+  display: flex;
+  font-size: var(--font-size-s);
+  color: var(--text-secondary);
+}
+
+.text {
+  text-align: start;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+.title {
+  display: flex;
+  font-weight: var(--font-weight-medium);
+  color: var(--text-main);
+}
+
+.more_options_button {
+  position: absolute;
+  pointer-events: none;
+  visibility: hidden;
+  right: 12px;
+}
+
+.panel_item:hover .more_options_button,
+.panel_item:focus-within .more_options_button {
+  pointer-events: all;
+  visibility: visible;
+}
+
+/* TabItem Specific Styles */
+
+.tab_button_link .text_container {
+  flex-wrap: wrap;
+}
+
+/* GroupItem Specific Styles */
+
+.group_info_link .icon_container {
+  background-color: var(--accent-1);
+  color: var(--accent-2);
+}
+
+.group_info_link .icon_container svg {
+  width: 20px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.group_info_link.compact .icon_container svg {
+  width: 18px;
+  position: unset;
+  top: unset;
+  left: unset;
+}
+
+.icon_container .number_of_tabs {
+  display: block;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  margin: var(--spacing-xs);
+  font-size: var(--font-size-l);
+}
+
+.compact .icon_container .number_of_tabs {
+  display: none;
+}
+
+.text_container .number_of_tabs {
+  display: none;
+}
+
+.compact .text_container .number_of_tabs {
+  display: block;
+  margin-left: var(--spacing-s);
+  color: var(--text-secondary);
+}
+
+.drag_image {
+  display: flex;
+  gap: var(--spacing-xl);
+  border-radius: 18px;
+  width: 180px;
+  padding: var(--spacing-m);
+  background-color: var(--accent-4);
+  position: absolute;
+  top: -9999px;
+  left: -9999px;
+  z-index: 20;
+}
+
+.drag_image .drag_icon_container {
+  background-color: var(--accent-3);
+  padding: var(--spacing-xs);
+  width: 24px;
+  aspect-ratio: 1/1;
+  border-radius: 12px;
+}
+
+.drag_image .drag_title {
+  color: var(--text-tertiary);
+}

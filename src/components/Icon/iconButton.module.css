@@ -1,0 +1,11 @@
+.icon_button {
+  width: 24px;
+  height: 24px;
+  padding: var(--spacing-xs);
+  border-radius: 50%;
+  color: var(--text-main);
+}
+
+.icon_button:hover {
+  background-color: var(--hover-1);
+}
